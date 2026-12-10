@@ -1,0 +1,51 @@
+# Flutter and local tooling
+.dart_tool/
+.flutter-plugins*
+.pub/
+.pub-cache/
+build/
+coverage/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+artifacts/
+__pycache__/
+*.pyc
+
+# Credentials, local data and backups
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+credentials*.json
+service-account*.json
+*.db
+*.sqlite*
+*.sql
+*.bak
+*.backup*
+*.zip
+*.apk
+*.aab
+*.ipa
+
+# Platform-generated local settings
+**/local.properties
+**/Pods/
+**/.symlinks/
+**/ephemeral/
+**/xcuserdata/
+**/Generated.xcconfig
+**/Generated *.xcconfig
+**/flutter_export_environment*.sh
+**/GeneratedPluginRegistrant.*
